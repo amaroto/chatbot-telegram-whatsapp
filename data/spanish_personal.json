@@ -1,0 +1,15 @@
+{
+  "responses": {
+    "estoy triste": "Lamento escuchar que te sientes así. Recuerda que los momentos difíciles son temporales. ¿Hay algo específico que te preocupe?",
+    "estoy feliz": "¡Me alegra mucho saber que estás feliz! Compartir las buenas noticias hace que la felicidad crezca.",
+    "estoy cansado": "El descanso es importante. Asegúrate de tomar pequeños descansos durante el día y dormir lo suficiente por la noche.",
+    "no puedo dormir": "Lamento escuchar eso. Algunas recomendaciones para dormir mejor incluyen mantener un horario regular, evitar pantallas antes de acostarte y crear un ambiente tranquilo.",
+    "me duele la cabeza": "Sentir dolor de cabeza puede ser muy molesto. Recuerda hidratarte bien y descansar los ojos si pasas mucho tiempo frente a pantallas.",
+    "necesito ayuda": "Estoy aquí para ayudarte. ¿Podrías decirme más específicamente qué tipo de ayuda necesitas?",
+    "tengo un problema": "Lamento escuchar que tienes un problema. Cuéntame más para ver si puedo ayudarte a encontrar una solución.",
+    "me siento solo": "La soledad puede ser difícil. Considera conectar con amigos o familiares, o participar en actividades comunitarias que te interesen.",
+    "estoy estresado": "El estrés afecta a todos en algún momento. Técnicas como la respiración profunda, el ejercicio y tomarse pequeños descansos pueden ayudar a manejarlo.",
+    "necesito consejo": "Estaré encantado de darte mi opinión. ¿Sobre qué tema necesitas consejo?"
+  },
+  "fallback": "Entiendo que esto es importante para ti. Estoy aquí para escucharte y ayudarte en lo que pueda."
+}

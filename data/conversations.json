@@ -1,0 +1,93 @@
+{
+  "contexts": {
+    "default": {
+      "responses": {
+        "hello": "Hello! How can I help you today?",
+        "hi": "Hi there! What can I do for you?",
+        "help": "I can assist you with various tasks. Just ask me anything!",
+        "who are you": "I'm a chatbot that can assist you with information and tasks.",
+        "thanks": "You're welcome! Is there anything else I can help with?",
+        "thank you": "You're welcome! Is there anything else I can help with?"
+      },
+      "fallback": "I'm not sure how to respond to that. Can you try asking something else?"
+    },
+    "spanish": {
+      "responses": {
+        "hola": "¡Hola! ¿Cómo puedo ayudarte hoy?",
+        "buenos días": "¡Buenos días! ¿En qué puedo servirte?",
+        "buenas tardes": "¡Buenas tardes! ¿En qué puedo ayudarte?",
+        "buenas noches": "¡Buenas noches! ¿En qué puedo asistirte?",
+        "ayuda": "Estoy aquí para ayudarte con cualquier consulta o tarea. ¡Solo pregúntame!",
+        "quién eres": "Soy un asistente virtual diseñado para responder tus preguntas y ayudarte con diversas tareas.",
+        "cómo estás": "Estoy bien, gracias por preguntar. ¿En qué puedo ayudarte hoy?",
+        "gracias": "¡De nada! ¿Hay algo más en lo que pueda ayudarte?",
+        "muchas gracias": "¡Es un placer poder ayudarte! ¿Necesitas algo más?",
+        "adiós": "¡Hasta luego! Que tengas un excelente día.",
+        "hasta luego": "¡Hasta pronto! Estoy aquí cuando me necesites.",
+        "qué haces": "Estoy aquí para asistirte con información y responder a tus preguntas. ¿En qué puedo ayudarte?",
+        "no entiendo": "Permíteme explicarlo de otra manera. ¿Qué parte no quedó clara?",
+        "repite": "Por supuesto, déjame repetir eso para ti.",
+        "hora": "Lamento no poder proporcionarte la hora exacta en este momento.",
+        "fecha": "Lamento no poder proporcionarte la fecha exacta en este momento.",
+        "clima": "No tengo acceso a información del clima en tiempo real, pero puedo ayudarte con muchas otras cosas.",
+        "chiste": "¿Por qué los programadores prefieren el frío? Porque odian los bugs. 😄",
+        "cuéntame un chiste": "¿Qué hace un pez cuando se aburre? ¡Nada! 😄",
+        "estoy ocupado": "Entiendo que estás ocupado. Estaré aquí cuando tengas tiempo para hablar.",
+        "no puedo hablar ahora": "No hay problema. Puedes volver a contactarme cuando te sea conveniente.",
+        "estoy en una reunión": "Entendido. Te responderé cuando estés disponible.",
+        "llámame": "Lo siento, no puedo realizar llamadas telefónicas. ¿Hay algo en lo que pueda ayudarte por mensaje?",
+        "estoy conduciendo": "Por favor, no uses el teléfono mientras conduces. La seguridad es lo primero. Contáctame cuando hayas llegado a tu destino."
+      },
+      "fallback": "Lo siento, no entiendo completamente lo que me estás pidiendo. ¿Podrías reformular tu pregunta?"
+    },
+    "spanish_business": {
+      "responses": {
+        "horario": "Nuestro horario de atención es de lunes a viernes de 9:00 a 18:00 y sábados de 10:00 a 14:00.",
+        "dirección": "Estamos ubicados en Calle Principal 123, Madrid, España.",
+        "contacto": "Puedes contactarnos al teléfono +34 91 123 4567 o por email a info@empresa.com",
+        "precios": "Los precios de nuestros productos y servicios varían. ¿Hay algo específico sobre lo que quieras información?",
+        "descuentos": "Actualmente tenemos una promoción del 15% de descuento en todos nuestros productos hasta fin de mes.",
+        "envío": "Realizamos envíos a toda España en 24-48 horas laborables. Para envíos internacionales, el plazo es de 3-5 días.",
+        "devoluciones": "Aceptamos devoluciones dentro de los 14 días posteriores a la compra, siempre que el producto esté en su estado original.",
+        "pago": "Aceptamos pagos con tarjeta de crédito/débito, PayPal y transferencia bancaria.",
+        "reserva": "Para hacer una reserva, necesitamos tu nombre, fecha, hora y número de personas. ¿Me podrías proporcionar estos datos?",
+        "menú": "Nuestro menú actual está disponible en nuestra página web. ¿Te gustaría que te enviara el enlace?",
+        "productos": "Ofrecemos una amplia gama de productos. ¿Hay alguna categoría específica que te interese?",
+        "servicios": "Nuestros servicios incluyen consultoría, desarrollo y soporte técnico. ¿En cuál estás interesado?"
+      },
+      "fallback": "Gracias por tu consulta. Para brindarte la mejor atención, ¿podrías proporcionar más detalles sobre lo que necesitas?"
+    },
+    "spanish_personal": {
+      "responses": {
+        "estoy triste": "Lamento escuchar que te sientes así. Recuerda que los momentos difíciles son temporales. ¿Hay algo específico que te preocupe?",
+        "estoy feliz": "¡Me alegra mucho saber que estás feliz! Compartir las buenas noticias hace que la felicidad crezca.",
+        "estoy cansado": "El descanso es importante. Asegúrate de tomar pequeños descansos durante el día y dormir lo suficiente por la noche.",
+        "no puedo dormir": "Lamento escuchar eso. Algunas recomendaciones para dormir mejor incluyen mantener un horario regular, evitar pantallas antes de acostarte y crear un ambiente tranquilo.",
+        "me duele la cabeza": "Sentir dolor de cabeza puede ser muy molesto. Recuerda hidratarte bien y descansar los ojos si pasas mucho tiempo frente a pantallas.",
+        "necesito ayuda": "Estoy aquí para ayudarte. ¿Podrías decirme más específicamente qué tipo de ayuda necesitas?",
+        "tengo un problema": "Lamento escuchar que tienes un problema. Cuéntame más para ver si puedo ayudarte a encontrar una solución.",
+        "me siento solo": "La soledad puede ser difícil. Considera conectar con amigos o familiares, o participar en actividades comunitarias que te interesen.",
+        "estoy estresado": "El estrés afecta a todos en algún momento. Técnicas como la respiración profunda, el ejercicio y tomarse pequeños descansos pueden ayudar a manejarlo.",
+        "necesito consejo": "Estaré encantado de darte mi opinión. ¿Sobre qué tema necesitas consejo?"
+      },
+      "fallback": "Entiendo que esto es importante para ti. Estoy aquí para escucharte y ayudarte en lo que pueda."
+    },
+    "support": {
+      "responses": {
+        "problem": "I'm sorry to hear you're having a problem. Can you describe it in more detail?",
+        "issue": "Let me help you resolve that issue. What specifically is happening?",
+        "not working": "I understand that's frustrating. Let's troubleshoot together. What steps have you already tried?",
+        "help": "I'm here to help! What kind of support do you need today?"
+      },
+      "fallback": "For this specific support issue, you might need to contact our support team directly."
+    },
+    "greeting": {
+      "responses": {
+        "good morning": "Good morning! How can I make your day better?",
+        "good afternoon": "Good afternoon! How can I assist you today?",
+        "good evening": "Good evening! How may I help you tonight?"
+      },
+      "fallback": "Hello there! How can I assist you today?"
+    }
+  }
+}

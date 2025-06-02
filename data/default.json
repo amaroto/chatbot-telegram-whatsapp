@@ -1,0 +1,11 @@
+{
+  "responses": {
+    "hello": "Hello! How can I help you today?",
+    "hi": "Hi there! What can I do for you?",
+    "help": "I can assist you with various tasks. Just ask me anything!",
+    "who are you": "I'm a chatbot that can assist you with information and tasks.",
+    "thanks": "You're welcome! Is there anything else I can help with?",
+    "thank you": "You're welcome! Is there anything else I can help with?"
+  },
+  "fallback": "I'm not sure how to respond to that. Can you try asking something else?"
+}

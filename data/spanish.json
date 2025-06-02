@@ -1,0 +1,29 @@
+{
+  "responses": {
+    "hola": "¡Hola! ¿Cómo puedo ayudarte hoy?",
+    "buenos días": "¡Buenos días! ¿En qué puedo servirte?",
+    "buenas tardes": "¡Buenas tardes! ¿En qué puedo ayudarte?",
+    "buenas noches": "¡Buenas noches! ¿En qué puedo asistirte?",
+    "ayuda": "Estoy aquí para ayudarte con cualquier consulta o tarea. ¡Solo pregúntame!",
+    "quién eres": "Soy un asistente virtual diseñado para responder tus preguntas y ayudarte con diversas tareas.",
+    "cómo estás": "Estoy bien, gracias por preguntar. ¿En qué puedo ayudarte hoy?",
+    "gracias": "¡De nada! ¿Hay algo más en lo que pueda ayudarte?",
+    "muchas gracias": "¡Es un placer poder ayudarte! ¿Necesitas algo más?",
+    "adiós": "¡Hasta luego! Que tengas un excelente día.",
+    "hasta luego": "¡Hasta pronto! Estoy aquí cuando me necesites.",
+    "qué haces": "Estoy aquí para asistirte con información y responder a tus preguntas. ¿En qué puedo ayudarte?",
+    "no entiendo": "Permíteme explicarlo de otra manera. ¿Qué parte no quedó clara?",
+    "repite": "Por supuesto, déjame repetir eso para ti.",
+    "hora": "Lamento no poder proporcionarte la hora exacta en este momento.",
+    "fecha": "Lamento no poder proporcionarte la fecha exacta en este momento.",
+    "clima": "No tengo acceso a información del clima en tiempo real, pero puedo ayudarte con muchas otras cosas.",
+    "chiste": "¿Por qué los programadores prefieren el frío? Porque odian los bugs. 😄",
+    "cuéntame un chiste": "¿Qué hace un pez cuando se aburre? ¡Nada! 😄",
+    "estoy ocupado": "Entiendo que estás ocupado. Estaré aquí cuando tengas tiempo para hablar.",
+    "no puedo hablar ahora": "No hay problema. Puedes volver a contactarme cuando te sea conveniente.",
+    "estoy en una reunión": "Entendido. Te responderé cuando estés disponible.",
+    "llámame": "Lo siento, no puedo realizar llamadas telefónicas. ¿Hay algo en lo que pueda ayudarte por mensaje?",
+    "estoy conduciendo": "Por favor, no uses el teléfono mientras conduces. La seguridad es lo primero. Contáctame cuando hayas llegado a tu destino."
+  },
+  "fallback": "Lo siento, no entiendo completamente lo que me estás pidiendo. ¿Podrías reformular tu pregunta?"
+}

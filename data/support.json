@@ -1,0 +1,9 @@
+{
+  "responses": {
+    "problem": "I'm sorry to hear you're having a problem. Can you describe it in more detail?",
+    "issue": "Let me help you resolve that issue. What specifically is happening?",
+    "not working": "I understand that's frustrating. Let's troubleshoot together. What steps have you already tried?",
+    "help": "I'm here to help! What kind of support do you need today?"
+  },
+  "fallback": "For this specific support issue, you might need to contact our support team directly."
+}

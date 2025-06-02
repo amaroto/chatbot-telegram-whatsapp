@@ -1,0 +1,17 @@
+{
+  "responses": {
+    "horario": "Nuestro horario de atención es de lunes a viernes de 9:00 a 18:00 y sábados de 10:00 a 14:00.",
+    "dirección": "Estamos ubicados en Calle Principal 123, Madrid, España.",
+    "contacto": "Puedes contactarnos al teléfono +34 91 123 4567 o por email a info@empresa.com",
+    "precios": "Los precios de nuestros productos y servicios varían. ¿Hay algo específico sobre lo que quieras información?",
+    "descuentos": "Actualmente tenemos una promoción del 15% de descuento en todos nuestros productos hasta fin de mes.",
+    "envío": "Realizamos envíos a toda España en 24-48 horas laborables. Para envíos internacionales, el plazo es de 3-5 días.",
+    "devoluciones": "Aceptamos devoluciones dentro de los 14 días posteriores a la compra, siempre que el producto esté en su estado original.",
+    "pago": "Aceptamos pagos con tarjeta de crédito/débito, PayPal y transferencia bancaria.",
+    "reserva": "Para hacer una reserva, necesitamos tu nombre, fecha, hora y número de personas. ¿Me podrías proporcionar estos datos?",
+    "menú": "Nuestro menú actual está disponible en nuestra página web. ¿Te gustaría que te enviara el enlace?",
+    "productos": "Ofrecemos una amplia gama de productos. ¿Hay alguna categoría específica que te interese?",
+    "servicios": "Nuestros servicios incluyen consultoría, desarrollo y soporte técnico. ¿En cuál estás interesado?"
+  },
+  "fallback": "Gracias por tu consulta. Para brindarte la mejor atención, ¿podrías proporcionar más detalles sobre lo que necesitas?"
+}

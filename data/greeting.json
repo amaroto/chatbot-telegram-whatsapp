@@ -1,0 +1,8 @@
+{
+  "responses": {
+    "good morning": "Good morning! How can I make your day better?",
+    "good afternoon": "Good afternoon! How can I assist you today?",
+    "good evening": "Good evening! How may I help you tonight?"
+  },
+  "fallback": "Hello there! How can I assist you today?"
+}
